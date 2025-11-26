@@ -1,0 +1,251 @@
+/* ----------- 💫 https://github.com/JaKooLit 💫 -------- */
+/* ...............Golden Noir................ */
+/* --- 👍 designed by https://github.com/Krautt  👍 --- */
+
+* {
+    /* font-family : "JetBrainsMono N  erd Font"; */
+    /* font-family: "Fira Sans Semibold", FontAwesome, Roboto, Helvetica, Arial, sans-serif; */
+    font-family: "FontAwesome";
+    font-weight: bold;
+	  min-height: 35px;  
+    /* set font-size to 100% if font scaling is set to 1.00 using nwg-look */
+    font-size: 103%;     
+    font-feature-settings: '"zero", "ss01", "ss02", "ss03", "ss04", "ss05", "cv31"';
+
+    color: rgba(255, 255, 255, 1);
+}
+
+window#waybar {
+    background: rgba(32,41,67,0.7);
+    border-radius: 40px;
+    /* margin: 22px 22px; */
+    /* color: #cba6f7; */
+
+}
+
+window#waybar.hidden {
+    opacity: 0.7;
+}
+
+window#waybar.empty,
+window#waybar.empty #window {
+    padding: 0px;
+    border: 0px;
+    background-color: rgba(32,41,67,0.7);
+}
+
+window#waybar.focused{
+    background:rgba(0, 100, 0, 0.1); 
+    
+}
+
+
+tooltip {
+    background: #1e1e2e;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #11111b;
+    color: #ffd700;
+}
+
+/*-----module groups----*/
+.modules-right {
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-right: 4px;
+	padding-left: 4px;
+
+}
+
+.modules-center {
+    /* border-left: 1px solid #ffd700;
+    border-right: 1px solid #ffd700;
+    border-radius: 20px; */
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-right: 4px;
+	padding-left: 4px;
+}
+
+.modules-left {
+
+  padding-top: 4px;
+	padding-bottom: 4px;
+	padding-right: 4px;
+	padding-left: 4px;
+}
+
+.workspaces {
+  transition: all 0.2s ease-in-out;
+  padding: 0px 10px;
+    margin: 4px 2px;
+    background-color: #2e3440;
+    opacity: 0.7;
+}
+
+#taskbar button.active,
+#workspaces button.active {
+    /* background-color: black; */
+    border-radius: 10%; 
+    padding-left: 25px;
+    padding-right: 25px;
+    animation: gradient_f 20s ease-in infinite;
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+    /* background-color: rgba(255,255,255,0.5); */
+    /* color: rgba(255, 255, 255, 1); */
+    background-color: #479FC2;
+    min-height: 5px;
+    border-radius: 15px;
+
+    color: #d8dee9;
+    /*border-radius: 10px;*/
+}
+
+#workspaces button.focused {
+    color: #d8dee9;
+}
+
+#workspaces button.urgent {
+    color: #11111b;
+    border-radius: 10px;
+}
+
+/* #taskbar button:hover, */
+/* #workspaces button:hover { */
+/*     color: #ffd700; */
+/*     border-radius: 15px; */
+/*  	padding-left: 2px; */
+/*     padding-right: 2px; */
+/*     animation: gradient_f 20s ease-in infinite; */
+/*     transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682); */
+/*     background-color: transparent; */
+/* } */
+/**/
+#backlight,
+#backlight-slider,
+#battery,
+#bluetooth,
+#clock,
+#cpu,
+#disk,
+#idle_inhibitor,
+#keyboard-state,
+#memory,
+#mode,
+#mpris,
+#network,
+#power-profiles-daemon,
+#pulseaudio,
+#pulseaudio-slider,
+#taskbar,
+#temperature,
+#tray,
+#window,
+#wireplumber,
+#workspaces,
+#custom-backlight,
+#custom-browser,
+#custom-cava_mvriz,
+#custom-cycle_wall,
+#custom-file_manager,
+#custom-keybinds,
+#custom-keyboard,
+#custom-light_dark,
+#custom-lock,
+#custom-hint,
+#custom-hypridle,
+#custom-menu,
+#custom-power_vertical,
+#custom-power,
+#custom-settings,
+#custom-spotify,
+#custom-swaync,
+#custom-tty,
+#custom-updater,
+#custom-weather,
+#custom-weather.clearNight,
+#custom-weather.cloudyFoggyDay,
+#custom-weather.cloudyFoggyNight,
+#custom-weather.default, 
+#custom-weather.rainyDay,
+#custom-weather.rainyNight,
+#custom-weather.severe,
+#custom-weather.showyIcyDay,
+#custom-weather.snowyIcyNight,
+#custom-weather.sunnyDay {
+    color: #e5d9f5;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-right: 6px;
+	padding-left: 6px;
+}
+
+#temperature.critical {
+    background-color: #ff0000;
+}
+
+@keyframes blink {
+    to {
+        color: #000000;
+    }
+}
+
+/*-----Indicators----*/
+#custom-hypridle.notactive,
+#idle_inhibitor.activated {
+	color: #39FF14;
+}
+
+#battery.critical:not(.charging) {
+	color: #f53c3c;
+	animation-name: blink;
+	animation-duration: 3.0s;
+	animation-timing-function: steps(12);
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+
+#pulseaudio-slider slider {
+    min-width: 0px;
+    min-height: 0px;
+    opacity: 0;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+    min-width: 80px;
+    min-height: 5px;
+    border-radius: 5px;
+    background-color: #22252a;
+}
+
+#pulseaudio-slider highlight {
+    min-height: 10px;
+    border-radius: 5px;
+    background-color: #ba5663;
+}
+
+#backlight-slider slider {
+    min-width: 0px;
+    min-height: 0px;
+    opacity: 0;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+#backlight-slider trough {
+    min-width: 80px;
+    min-height: 10px;
+    border-radius: 5px;
+    background-color: #22252a;
+}
+
+#backlight-slider highlight {
+    min-width: 10px;
+    border-radius: 5px;
+    background-color: #ba5663;
+}
