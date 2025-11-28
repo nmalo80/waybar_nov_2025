@@ -107,6 +107,7 @@
 	"tooltip": true,
 	"on-click": "blueman-manager",
   //"on-click-right": "sleep 0.1 && rofi -no-config -show fb -modes 'fb:~/.config/hypr/scripts/btinfo.sh'",
+  "on-click-right": "alacritty -e ~/.config/waybar/scripts/bt_percentage.sh",
 },
 "clock#date": {
 	"interval": 1,

@@ -92,9 +92,23 @@
 
 "custom/lock": {
 	"format": "󰌾",
-	"on-click": "$HOME/.config/hypr/scripts/LockScreen.sh",
+	"on-click": "$OME/.config/hypr/scripts/LockScreen.sh",
 	"tooltip": true,
 	"tooltip-format": "󰷛 Screen Lock",
+},
+
+"custom/monitors":{
+    "format": "⬜",
+},
+
+"custom/monitor_1":{
+    "format": " [🖥️] ",
+    "on-click": "$HOME/.config/hypr/scripts/monitor_config_change.py 1",
+},
+
+"custom/monitor_2":{
+    "format": " [🖥️🖥️] ",
+    "on-click": "$HOME/.config/hypr/scripts/monitor_config_change.py 2",
 },
 
 "custom/menu": {

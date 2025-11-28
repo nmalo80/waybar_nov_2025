@@ -14,11 +14,9 @@
         },
 	"modules": [
 		"custom/menu",
-		"custom/light_dark",
 		"custom/file_manager",
 		"custom/tty",
 		"custom/browser",
-		"custom/settings",
 	]
 },
 "group/motherboard": {
@@ -29,6 +27,46 @@
 		"memory",
 		"temperature",
 		"disk",
+	]
+},
+
+"group/app_drawer_2": {
+	"orientation": "inherit",
+	"drawer": {
+		"transition-duration": 500,
+		"children-class": "custom/menu",
+		"transition-left-to-right": false
+        },
+	"modules": [
+		"custom/menu",
+		"custom/file_manager",
+		"custom/tty",
+		"custom/browser",
+	]
+},
+"group/motherboard": {
+	"orientation": "horizontal",
+	"modules": [
+		"cpu",
+		"power-profiles-daemon",
+		"memory",
+		"temperature",
+		"disk",
+	]
+},
+
+
+"group/monitors":{
+	"orientation": "inherit",
+	"drawer": {
+		"transition-duration": 500,
+		"children-class": "custom/monitors",
+		"transition-left-to-right": true
+  },
+  "modules": [
+		"custom/monitors",
+		"custom/monitor_1",
+		"custom/monitor_2",
 	]
 },
 

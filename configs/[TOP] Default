@@ -19,20 +19,20 @@
 	"margin-right": 8,
 	
 	"modules-left": [
-		"custom/menu",
    	"custom/cava_mviz",
-		"hyprland/window",
 	],
   "modules-center": [
-  	"mpris", 
+//  	"mpris", 
+ 		"hyprland/window",
+    "custom/separator#dot-line",
+ 		"clock#2",
   ],
 	"modules-right": [
     "hyprland/workspaces#numbers2",
 		"custom/separator#dot-line",
-		//"custom/separator#dot-line",
 		//"custom/hint",
-		"clock#2",
-    "group/mobo_drawer"
+    "group/app_drawer_2",
+
 	], 
 },
 {
@@ -64,11 +64,18 @@
 	//"temperature",
 	//"custom/separator#dot-line", 
 	//"memory",
-	//"custom/separator#dot-line",
+  "custom/separator#dot-line",
 	//"custom/separator#blank_3",
 	//"custom/light_dark",
-
   "hyprland/workspaces#numbers2",
+  "custom/separator#dot-line",
+		"temperature",		
+		"cpu",
+		"power-profiles-daemon",	
+		"memory",
+		"disk",
+
+
 	],
 
 "modules-center": [
@@ -77,8 +84,8 @@
 	"custom/separator#dot-line",
 	//"custom/separator#dot-line",
 	//"custom/hint",
-	"clock#2",
-  "group/mobo_drawer"
+	"clock#2"
+  //"group/mobo_drawer"
 	], 
 
 "modules-right": [
@@ -100,7 +107,8 @@
 	"custom/swaync",
 	"clock#4",
 	"idle_inhibitor",
-	"custom/power",
+	"group/monitors",
+  "custom/power",
 	],
 
   "network": {
